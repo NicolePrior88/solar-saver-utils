@@ -1,10 +1,10 @@
 # Solar Saver Utils
 
-A colletion of handy utility scripts for the Solar Saver team.
+A collection of handy utility scripts for the Solar Saver team.
 
 ## What's here
 
-- `calculate_savings.js` — estimates monthly energy savigns based on panel output and tarrif rates
+- `calculate_savings.js` — estimates monthly energy savings based on panel output and tariff rates
 
 ## Usage
 
@@ -14,10 +14,10 @@ Run any script directly with Node.js:
 node calculate_savings.js
 ```
 
-## Contributers
+## Contributors
 
 - Nicole Prior
 
-## Licence
+## License
 
 MIT
